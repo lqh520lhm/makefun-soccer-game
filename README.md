@@ -1,8 +1,8 @@
 # Backyard Cup — 5v5 Street Soccer
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![Backyard Cup](https://img.shields.io/badge/game-Backyard%20Cup-green)](https://make.fun/bounty/best-soccer-game-20261207-1600)
-[![5v5](https://img.shields.io/badge/players-5v5-orange)](https://make.fun/bounty/best-soccer-game-20261207-1600)
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/lqh520lhm/makefun-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/lqh520lhm/makefun-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
 
 A 3-minute 5v5 street soccer game. You play the striker: pass, dribble and
 shoot your way to 3 goals before the clock runs out — or win it in golden
